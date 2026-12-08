@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="SDCOM">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="180" fill="url(#bg)"/>
+  <rect width="1200" height="180" fill="url(#shade)"/>
+  <g fill="#ffffff" opacity="0.1">
+    <circle cx="130" cy="30" r="95"/>
+    <circle cx="1070" cy="160" r="130"/>
+    <circle cx="905" cy="15" r="55"/>
+  </g>
+  <text x="600" y="98" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="72" font-weight="800" letter-spacing="8" fill="#ffffff">SDCOM</text>
+  <text x="600" y="138" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" letter-spacing="4" fill="#ffffff" opacity="0.85">code · containers · small tools</text>
+</svg>
