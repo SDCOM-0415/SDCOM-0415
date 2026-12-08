@@ -1,22 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="SDCOM">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="SDCOM">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#6366f1"/>
-      <stop offset="100%" stop-color="#a855f7"/>
+      <stop offset="0%" stop-color="#828282"/>
+      <stop offset="50%" stop-color="#534b4a"/>
+      <stop offset="100%" stop-color="#2e2b2b"/>
     </linearGradient>
     <linearGradient id="shade" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.35"/>
+      <stop offset="0%" stop-color="#1a1818" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1a1818" stop-opacity="0.4"/>
     </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f98e46"/>
+      <stop offset="100%" stop-color="#e06466"/>
+    </linearGradient>
+    <clipPath id="avatarClip"><circle cx="980" cy="90" r="62"/></clipPath>
   </defs>
   <rect width="1200" height="180" fill="url(#bg)"/>
   <rect width="1200" height="180" fill="url(#shade)"/>
-  <g fill="#ffffff" opacity="0.1">
-    <circle cx="130" cy="30" r="95"/>
-    <circle cx="1070" cy="160" r="130"/>
-    <circle cx="905" cy="15" r="55"/>
-  </g>
-  <text x="600" y="98" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="72" font-weight="800" letter-spacing="8" fill="#ffffff">SDCOM</text>
-  <text x="600" y="138" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" letter-spacing="4" fill="#ffffff" opacity="0.85">code · containers · small tools</text>
+  <circle cx="130" cy="30" r="95" fill="#ffffff" opacity="0.07"/>
+  <circle cx="1120" cy="165" r="120" fill="#ffffff" opacity="0.05"/>
+  <circle cx="905" cy="20" r="45" fill="#ffffff" opacity="0.06"/>
+  <circle cx="980" cy="90" r="66" fill="none" stroke="url(#accent)" stroke-width="4"/>
+  <image x="918" y="28" width="124" height="124" xlink:href="avatar.png" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
+  <text x="520" y="98" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="72" font-weight="800" letter-spacing="8" fill="#ffffff">SDCOM</text>
+  <text x="520" y="138" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" letter-spacing="4" fill="#ffffff" opacity="0.85">code · containers · small tools</text>
+  <rect x="0" y="174" width="1200" height="6" fill="url(#accent)"/>
 </svg>
