@@ -36,13 +36,13 @@ SDCOM :: profile
 | ├ 公开 | `163` |
 | ├ 私有 | `76` |
 | └ 机密 | `6` |
-| 涉及顶层组织 | `14`（`SDCOM`、`hydun`、`SDCOM_code`、`SDCOM_Mirror`、`MiaoJu`、`Furryx` 等） |
-| SDCOM 组织公开仓库 | `45` |
-| SDCOM 子组织 | `4`（`ai` / `Web` / `moren` / `ksl-server`） |
+| 涉及顶层组织 | `14` |
+| 本组织公开仓库 | `45` |
+| 子组织 | `4` |
 | 组织成员 | `2` |
 | 常用域名 | `sdcom.asia`、`sdcom.top` |
 
-> 数据取自 CNB 接口，会随时间变化；私有与机密仓库只计入数量，不展开名称。
+> 数据取自 CNB 接口，会随时间变化；组织与私有 / 机密仓库只计入数量，不展开名称。
 
 ## 03 / 主力语言
 
@@ -75,42 +75,15 @@ SDCOM :: profile
 [ platform ]  CNB CI/CD (main) · GitHub mirror · Docker registry
 ```
 
-## 05 / 精选仓库
+## 05 / 项目方向
 
-### 网站与前端
+不逐一列出仓库，只按方向概括：
 
-- [Web/www.sdcom.top](https://cnb.cool/SDCOM/Web/www.sdcom.top) — 个人站点源码
-- [Web/www.sdcom.asia](https://cnb.cool/SDCOM/Web/www.sdcom.asia) — 另一个站点源码
-- [AMLL-Pages](https://cnb.cool/SDCOM/AMLL-Pages) — 使用 AMLL 组件、兼容 Meting-Api 的网页音乐播放器
-- [Web/Music_Player](https://cnb.cool/SDCOM/Web/Music_Player) — 网页音乐播放器
-- [Cyberpunk-web](https://cnb.cool/SDCOM/Cyberpunk-web) — 赛博朋克桌游的网页端实现
-- [Web/html](https://cnb.cool/SDCOM/Web/html) — HTML 模板
-
-### 音乐与媒体
-
-- [Meting-Api](https://cnb.cool/SDCOM/Meting-Api) — 音乐 API 服务
-- [ai/Audio-Separator](https://cnb.cool/SDCOM/ai/Audio-Separator) — 音频分离相关项目
-- [Web/Music_Player](https://cnb.cool/SDCOM/Web/Music_Player) — 播放器前端实践
-
-### AI 与效率工具
-
-- [QFun-Plugin-Skill](https://cnb.cool/SDCOM/QFun-Plugin-Skill) · [allinssl-plugin-skill](https://cnb.cool/SDCOM/allinssl-plugin-skill) · [amll-plugin-dev](https://cnb.cool/SDCOM/amll-plugin-dev) — 插件 / Skill 开发相关
-- [WeTypeTouchBarBridge](https://cnb.cool/SDCOM/WeTypeTouchBarBridge) — 输入体验相关的小工具
-- [hello-cnb](https://cnb.cool/SDCOM/hello-cnb) — 通过闯关任务学习 CNB 平台核心功能
-
-### 运维、容器与基础设施
-
-- [btpanel](https://cnb.cool/SDCOM/btpanel) — 宝塔面板 Docker 镜像
-- [frps-shell](https://cnb.cool/SDCOM/frps-shell) · [frpc-shell](https://cnb.cool/SDCOM/frpc-shell) — frp 服务端 / 客户端一键安装脚本与镜像
-- [SDCOM-Docker](https://cnb.cool/SDCOM/SDCOM-Docker) · [Docker](https://cnb.cool/SDCOM/Docker) — 镜像存放与构建测试
-- [nezha](https://cnb.cool/SDCOM/nezha) · [linux_system_info](https://cnb.cool/SDCOM/linux_system_info) · [homebrew_mirrors](https://cnb.cool/SDCOM/homebrew_mirrors) — 监控、系统信息与镜像相关
-- [docs](https://cnb.cool/SDCOM/docs) — 宝塔面板产品文档
-
-### 练习与存档
-
-- [moren](https://cnb.cool/SDCOM/moren) 子组织：`html`、`python`、`node`、`docker`、`jiben` 等基础练习
-- [Image-to-Braille](https://cnb.cool/SDCOM/Image-to-Braille) — 图片转盲文项目的汉化版
-- [snk](https://cnb.cool/SDCOM/snk) · [winXP](https://cnb.cool/SDCOM/winXP) · [H.D.D-System](https://cnb.cool/SDCOM/H.D.D-System) — 一些好玩的小项目
+- **网站与前端**：个人站点、网页播放器、模板与网页端小项目
+- **音乐与媒体**：音乐 API、音频处理与播放器实践
+- **AI 与效率工具**：插件 / Skill 开发、输入体验工具、平台学习任务
+- **运维、容器与基础设施**：镜像构建与存放、内网穿透脚本、面板镜像、监控与系统信息
+- **练习与存档**：语言基础练习、汉化项目与趣味小项目
 
 ## 06 / 找到我
 
