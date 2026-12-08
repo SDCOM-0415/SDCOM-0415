@@ -28,38 +28,49 @@ SDCOM :: profile
 
 ## 02 / 数字画像
 
+统计范围：当前账号有权限访问的全部仓库（含私有 / 机密，以及参与的其他组织项目）。
+
 | 指标 | 数值 |
 | --- | --- |
-| 公开仓库 | `45` |
-| 子组织 | `4`（`ai` / `Web` / `moren` / `ksl-server`） |
+| 可访问仓库 | `245` |
+| ├ 公开 | `163` |
+| ├ 私有 | `76` |
+| └ 机密 | `6` |
+| 涉及顶层组织 | `14`（`SDCOM`、`hydun`、`SDCOM_code`、`SDCOM_Mirror`、`MiaoJu`、`Furryx` 等） |
+| SDCOM 组织公开仓库 | `45` |
+| SDCOM 子组织 | `4`（`ai` / `Web` / `moren` / `ksl-server`） |
 | 组织成员 | `2` |
 | 常用域名 | `sdcom.asia`、`sdcom.top` |
-| 主仓库 | `SDCOM/SDCOM`（本页） |
 
-> 数据取自 CNB 公开接口，会随时间变化。
+> 数据取自 CNB 接口，会随时间变化；私有与机密仓库只计入数量，不展开名称。
 
 ## 03 / 主力语言
 
-按 45 个公开仓库的 CNB 主语言标记统计（5 个未标注）。`Shell` 与 `Dockerfile` 并列第一 —— 这个组织更偏「能跑起来的脚本和容器」，而不是单一业务语言。
+按上述 245 个仓库的 CNB 主语言标记统计（58 个未标注）。**Shell 第一（37），Python 第二（27）**；Markdown 属于文档标记，若只看代码语言，Dockerfile、HTML、Vue 紧随其后。
 
-| 语言 | 仓库数 | 分布 |
-| --- | ---: | --- |
-| Shell | 8 | `████████░░` 17.8% |
-| Dockerfile | 8 | `████████░░` 17.8% |
-| HTML | 6 | `██████░░░░` 13.3% |
-| Python | 4 | `████░░░░░░` 8.9% |
-| JavaScript | 4 | `████░░░░░░` 8.9% |
-| TypeScript | 3 | `███░░░░░░░` 6.7% |
-| Markdown | 3 | `███░░░░░░░` 6.7% |
-| CSS | 1 | `█░░░░░░░░░` 2.2% |
-| Go | 1 | `█░░░░░░░░░` 2.2% |
+| 语言 | 仓库数 | 占比 | 分布 |
+| --- | ---: | ---: | --- |
+| Shell | 37 | 15.1% | `██████████` |
+| Python | 27 | 11.0% | `███████░░░` |
+| Markdown | 22 | 9.0% | `██████░░░░` |
+| HTML | 16 | 6.5% | `████░░░░░░` |
+| Dockerfile | 14 | 5.7% | `████░░░░░░` |
+| Vue | 13 | 5.3% | `████░░░░░░` |
+| JavaScript | 13 | 5.3% | `████░░░░░░` |
+| TypeScript | 12 | 4.9% | `███░░░░░░░` |
+| Go | 10 | 4.1% | `███░░░░░░░` |
+| PHP | 7 | 2.9% | `██░░░░░░░░` |
+| Java | 4 | 1.6% | `█░░░░░░░░░` |
+| Dart | 3 | 1.2% | `█░░░░░░░░░` |
+| CSS | 2 | 0.8% | `█░░░░░░░░░` |
 
 ## 04 / 技术栈地图
 
 ```text
-[ frontend ]  HTML · CSS · JavaScript · TypeScript
+[ frontend ]  HTML · CSS · JavaScript · TypeScript · Vue
 [ scripting ] Shell · Python
-[ backend  ]  Python · Go
+[ backend  ]  Python · Go · PHP · Java
+[ mobile   ]  Dart
 [ infra    ]  Dockerfile · Docker · nginx · frp · 宝塔面板
 [ platform ]  CNB CI/CD (main) · GitHub mirror · Docker registry
 ```
