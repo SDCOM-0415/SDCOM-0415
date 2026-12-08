@@ -2,10 +2,14 @@
 
 <img src="out/banner.svg" width="100%" alt="SDCOM" />
 
-### hi, i'm SDCOM
+## hi, i'm SDCOM
 
-还在读五年制大专，慢慢学着把想到的东西做出来 ✿
-*still a student, learning to build things one small project at a time.*
+五年制大专在读，把想到的东西一点点做出来 ✿  
+*Still a student, learning by building things one small project at a time.*
+
+喜欢用网页和小工具记录想法，也写脚本把服务器上的活儿自动化。边学边做，做出来再慢慢改好。
+
+**常用语言**
 
 ![Shell](https://img.shields.io/badge/-Shell-89e051?style=for-the-badge&logo=gnubash&logoColor=fff)
 ![Python](https://img.shields.io/badge/-Python-3572A5?style=for-the-badge&logo=python&logoColor=fff)
@@ -14,19 +18,20 @@
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=fff)
 
-<br>
+---
+
+### 我的贡献蛇
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="out/github-snake-dark.svg">
-  <img src="out/github-snake.svg" alt="contribution snake" width="880" style="max-width:100%;height:auto;" />
+  <img src="out/github-snake.svg" alt="SDCOM 的贡献蛇" width="880" style="max-width:100%;height:auto;" />
 </picture>
 
-<br>
+---
 
-[![CNB](https://img.shields.io/badge/CNB-cnb.cool%2FSDCOM-1f6feb?style=for-the-badge&logo=git&logoColor=fff)](https://cnb.cool/SDCOM)
-[![GitHub](https://img.shields.io/badge/GitHub-SDCOM--0415-181717?style=for-the-badge&logo=github&logoColor=fff)](https://github.com/SDCOM-0415)
-[![sdcom.asia](https://img.shields.io/badge/Web-sdcom.asia-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=fff)](https://www.sdcom.asia)
-[![sdcom.top](https://img.shields.io/badge/Web-sdcom.top-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=fff)](https://www.sdcom.top)
+### 找到我
+
+[CNB](https://cnb.cool/SDCOM) · [GitHub](https://github.com/SDCOM-0415) · [sdcom.asia](https://www.sdcom.asia) · [sdcom.top](https://www.sdcom.top)
 
 <img src="out/wave.svg" width="100%" alt="" />
 
