@@ -31,7 +31,10 @@
 
 ### 找到我
 
-[CNB](https://cnb.cool/SDCOM) · [GitHub](https://github.com/SDCOM-0415) · [sdcom.asia](https://www.sdcom.asia) · [sdcom.top](https://www.sdcom.top)
+[![CNB](https://img.shields.io/badge/CNB-cnb.cool%2FSDCOM-1f6feb?style=for-the-badge&logo=git&logoColor=fff)](https://cnb.cool/SDCOM)
+[![GitHub](https://img.shields.io/badge/GitHub-SDCOM--0415-181717?style=for-the-badge&logo=github&logoColor=fff)](https://github.com/SDCOM-0415)
+[![sdcom.asia](https://img.shields.io/badge/Web-sdcom.asia-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=fff)](https://www.sdcom.asia)
+[![sdcom.top](https://img.shields.io/badge/Web-sdcom.top-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=fff)](https://www.sdcom.top)
 
 <img src="out/wave.svg" width="100%" alt="" />
 
