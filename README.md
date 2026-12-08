@@ -2,8 +2,6 @@
 
 <img src="out/banner.svg" width="100%" alt="SDCOM" />
 
-<img src="out/avatar.png" width="130" alt="SDCOM 的头像" style="border-radius:50%;border:4px solid #f98e46;" />
-
 ### hi, i'm SDCOM
 
 还在读五年制大专，慢慢学着把想到的东西做出来 ✿
