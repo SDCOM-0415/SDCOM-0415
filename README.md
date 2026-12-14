@@ -11,7 +11,7 @@
 
 **常用语言**
 
-*统计涵盖 CNB 与 GitHub（SDCOM-0415）仓库*
+*统计涵盖 CNB 与 GitHub（SDCOM-0415）仓库，GitHub 部分含本人有提交的 fork*
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=for-the-badge&logo=javascript&logoColor=fff)
 ![HTML](https://img.shields.io/badge/-HTML-e34c26?style=for-the-badge&logo=html5&logoColor=fff)
@@ -23,6 +23,10 @@
 ![Vue](https://img.shields.io/badge/-Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=fff)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=fff)
+![Objective-C](https://img.shields.io/badge/-Objective-C-438eff?style=for-the-badge)
+![C](https://img.shields.io/badge/-C-555555?style=for-the-badge&logo=c&logoColor=fff)
+![Rust](https://img.shields.io/badge/-Rust-dea584?style=for-the-badge&logo=rust&logoColor=fff)
+![Astro](https://img.shields.io/badge/-Astro-ff5a03?style=for-the-badge)
 
 ---
 
