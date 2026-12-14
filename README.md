@@ -11,8 +11,6 @@
 
 **常用语言**
 
-*统计涵盖 CNB 与 GitHub（SDCOM-0415）仓库，GitHub 部分含本人有提交的 fork*
-
 ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=for-the-badge&logo=javascript&logoColor=fff)
 ![HTML](https://img.shields.io/badge/-HTML-e34c26?style=for-the-badge&logo=html5&logoColor=fff)
 ![CSS](https://img.shields.io/badge/-CSS-563d7c?style=for-the-badge&logo=css3&logoColor=fff)
