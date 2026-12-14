@@ -32,8 +32,8 @@ jobs:
       - name: Commit files
         run: |
           git add out/
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
+          git config --local user.email "127208666+SDCOM-0415@users.noreply.github.com"
+          git config --local user.name "SDCOM-0415"
           git commit --allow-empty -m "update github-contribution-grid-snake.svg" -a
       - name: Push changes
         uses: ad-m/github-push-action@master
