@@ -21,7 +21,7 @@
 ![Vue](https://img.shields.io/badge/-Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=fff)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=fff)
-![Objective-C](https://img.shields.io/badge/-Objective-C-438eff?style=for-the-badge)
+![Objective-C](https://img.shields.io/badge/-Objective--C-438eff?style=for-the-badge)
 ![C](https://img.shields.io/badge/-C-555555?style=for-the-badge&logo=c&logoColor=fff)
 ![Rust](https://img.shields.io/badge/-Rust-dea584?style=for-the-badge&logo=rust&logoColor=fff)
 ![Astro](https://img.shields.io/badge/-Astro-ff5a03?style=for-the-badge)
